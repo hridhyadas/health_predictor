@@ -1,0 +1,73 @@
+# Python
+
+**pycache**/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+
+venv/
+.venv/
+env/
+ENV/
+
+# Environment Variables
+
+.env
+
+# Database
+
+patients.db
+
+# IDE
+
+.vscode/
+.idea/
+
+# OS Files
+
+.DS_Store
+Thumbs.db
+
+# Test / Cache
+
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Build Files
+
+build/
+dist/
+*.egg-info/
+
+# Jupyter
+
+.ipynb_checkpoints/
+
+# Logs
+
+*.log
+
+# Temporary Files
+
+*.tmp
+*.temp
+
+# Project Output
+
+output/
+
+# IMPORTANT:
+
+# Keep the training dataset in the repository
+
+# Do NOT ignore health_data.csv
+
+#
+
+# If you want to ignore other CSV files:
+
+# *.csv
+
+# !health_data.csv
